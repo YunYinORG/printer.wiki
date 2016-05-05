@@ -10,4 +10,6 @@
       |--File.cs
       |--FileList.cs
       |--Database.cs
+   |--Log.cs
+   |--Json.cs
 
